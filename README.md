@@ -37,7 +37,7 @@
 ---
 
 <div align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=R3d&theme=vision_friendly_dark" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=javaxcf&theme=vision_friendly_dark" />
 <br/>
 <img src="./profile-3d-contrib/profile-night-view.svg" />
 </div>
