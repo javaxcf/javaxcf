@@ -38,6 +38,8 @@
 &nbsp;&nbsp;
 <img src="https://templates.images.credential.net/1677682410975725023965573912354.png" height="120" />
 &nbsp;&nbsp;
+<img src="https://templates.images.credential.net/16776823122090017879526713130770.png" height="120" />
+&nbsp;&nbsp;
 <img src="https://api.eu.badgr.io/public/assertions/EnPV8EaOS_2TCRGa1sRu-Q/image" height="120" />
 &nbsp;&nbsp;
 <img src="https://media.badges.parchment.eu/uploads/badges/assertion-tVP9XtJfQpWd3imRpjjOJg.png" height="120" />
