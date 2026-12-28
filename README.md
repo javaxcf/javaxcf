@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=8B0000&height=200&section=header&text=javaxcf&fontSize=80&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=Pentester%20%7C%20Red%2FPurple%20Team%20%7C%20Professor%20%7C%20Speaker&descAlignY=58" />
+<img src="./Attach/mygit.jpeg" width="100%" alt="javaxcf" />
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FF3333&center=true&vCenter=true&random=false&width=800&lines=14x+CVE+Author;OSEP+%C2%B7+OSCP+%C2%B7+OSWP+%C2%B7+CRTO+%C2%B7+CRTL+%C2%B7+eWPTX+%C2%B7+eWPT+%C2%B7+DCPT;H2HC+2024+%26+307+2026+Speaker;Maldev+%26+EDR+Evasion+Researcher;Red+Team+%26+Purple+Team+Professor" />
 
 ---
